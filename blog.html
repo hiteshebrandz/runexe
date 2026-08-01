@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — RunExe Technology</title>
+<meta name="description" content="Insights on software development, design, security, and digital transformation from the RunExe Technology team in Mumbai.">
+<link rel="canonical" href="https://runexe.tech/blog.html">
+<meta name="theme-color" content="#A12D2F">
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>(function(){var t=localStorage.getItem('runexe-theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');})();</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<nav id="nb">
+  <a href="index.html" class="nl"><img class="nl-ico" src="assets/logo.png" alt="RunExe" width="42" height="42"><span class="nl-txt"><span>Run</span><span class="red">Exe</span></span></a>
+  <div class="nav-end">
+    <ul class="nm">
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="tools.html">Tools</a></li><li><a href="blog.html">Blog</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html" class="ncta">Contact Us</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMob()" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mob-menu" id="mobMenu">
+  <a href="index.html" onclick="toggleMob()">Home</a><a href="about.html" onclick="toggleMob()">About</a><a href="services.html" onclick="toggleMob()">Services</a><a href="portfolio.html" onclick="toggleMob()">Portfolio</a><a href="tools.html" onclick="toggleMob()">Tools</a><a href="blog.html" onclick="toggleMob()">Blog</a><a href="careers.html" onclick="toggleMob()">Careers</a><a href="contact.html" class="mcta" onclick="toggleMob()">Contact Us</a>
+</div>
+
+<header class="page-hero">
+  <div class="page-hero-inner">
+    <div class="sec-eyebrow">Blog</div>
+    <h1>Insights &amp; <em>Resources</em></h1>
+    <p class="page-hero-sub">Thoughts on software, design, security, and building in the digital age.</p>
+  </div>
+</header>
+
+<main>
+  <div class="page-content">
+    <div class="blog-grid">
+      <article class="glass blog-card">
+        <div class="blog-meta"><span class="blog-cat">Strategy</span><span>15 April 2026</span><span>6 min read</span></div>
+        <h3>The Blueprint for Digital Transformation in 2026</h3>
+        <p>Digital transformation is no longer optional. We break down the essential pillars — cloud adoption, AI integration, and agile operations — that define successful transformation in 2026.</p>
+      </article>
+      <article class="glass blog-card">
+        <div class="blog-meta"><span class="blog-cat">Design</span><span>8 April 2026</span><span>4 min read</span></div>
+        <h3>Why Dark Theme UI Is More Than Just a Design Trend</h3>
+        <p>Dark mode is now an expectation, not a feature. We explore the UX psychology, accessibility implications, and technical considerations behind building a great dark-themed interface.</p>
+      </article>
+      <article class="glass blog-card">
+        <div class="blog-meta"><span class="blog-cat">Security</span><span>1 April 2026</span><span>5 min read</span></div>
+        <h3>Securing the Cloud: 5 Essential Vulnerability Checks</h3>
+        <p>Cloud misconfiguration is one of the top causes of data breaches. Here are five critical checks every business must perform to protect their cloud infrastructure from exposure.</p>
+      </article>
+    </div>
+
+    <section class="page-section" style="margin-top:4rem;">
+      <div class="newsletter glass" style="padding:2.5rem;">
+        <div class="sec-hd">
+          <h2 class="sec-title">Stay in the <em>Loop</em></h2>
+          <p class="sec-sub">Get practical tech insights delivered to your inbox. No spam, ever.</p>
+        </div>
+        <div class="newsletter-form">
+          <input type="email" placeholder="you@company.com" aria-label="Email address">
+          <button class="btn-r" onclick="handleNewsletter(this)">Subscribe</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="ft">
+    <div class="ft-brand">
+      <div class="ft-logo-row"><img src="assets/logo.png" alt="RunExe Technology" width="40" height="40"><span class="ft-brand-name"><span>Run</span><span class="red">Exe</span> Technology</span></div>
+      <div class="ft-brand-tag">Turning ideas into full-scale apps across every domain.</div>
+      <div class="ft-socials">
+        <a href="https://instagram.com/runexe" class="ft-soc" target="_blank" rel="noopener">IG</a>
+        <a href="https://facebook.com/runexe" class="ft-soc" target="_blank" rel="noopener">f</a>
+        <a href="https://linkedin.com/company/runexe" class="ft-soc" target="_blank" rel="noopener">in</a>
+        <a href="https://x.com/runexe" class="ft-soc" target="_blank" rel="noopener">X</a>
+      </div>
+    </div>
+    <div><div class="ft-col-t">Menu</div><ul class="ft-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="tools.html">Tools</a></li><li><a href="blog.html">Blog</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+    <div><div class="ft-col-t">Services</div><ul class="ft-links"><li><a href="services.html">Software Development</a></li><li><a href="services.html">UI/UX Design</a></li><li><a href="services.html">Cloud Services</a></li><li><a href="services.html">Cybersecurity</a></li><li><a href="services.html">AI &amp; ML</a></li></ul></div>
+    <div><div class="ft-col-t">Contact</div><ul class="ft-links"><li><a href="mailto:info@runexe.tech">info@runexe.tech</a></li><li><a href="tel:+919554022084">+91 9554022084</a></li><li><a href="contact.html">Get in Touch</a></li><li><a href="https://linkedin.com/company/runexe" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+  </div>
+  <div class="ft-bottom">
+    <span>&copy; 2026 RunExe Technology. All rights reserved.</span>
+    <span class="ft-bottom-mid">Engineering your ideas into reality.</span>
+    <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode"><span class="ti-sun" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></span><span class="ti-moon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor" stroke="none"/></svg></span></button>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

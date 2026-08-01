@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RunExe Technology — We Build Your Ideas Into Apps</title>
+<meta name="description" content="RunExe Technology builds custom software, mobile apps, ERP, SaaS, and cloud platforms in Mumbai, India — from idea to production. Start your project today.">
+<meta name="keywords" content="RunExe, software development, custom software development, mobile apps, ERP, SaaS, DevOps, automation, cloud platforms, Mumbai, India">
+<meta name="author" content="RunExe Technology">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow">
+<meta name="theme-color" content="#A12D2F">
+<meta name="geo.region" content="IN-MH">
+<meta name="geo.placename" content="Mumbai">
+<link rel="canonical" href="https://runexe.tech/">
+<link rel="sitemap" type="application/xml" href="https://runexe.tech/sitemap.xml">
+<meta property="og:title" content="RunExe Technology — We Build Your Ideas Into Apps">
+<meta property="og:description" content="Custom software, mobile apps, ERP, SaaS, and cloud development in Mumbai, India. Turning ideas into full-scale production apps.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://runexe.tech/">
+<meta property="og:site_name" content="RunExe Technology">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://runexe.tech/assets/logo.png">
+<meta property="og:image:alt" content="RunExe Technology logo">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@runexe">
+<meta name="twitter:title" content="RunExe Technology — We Build Your Ideas Into Apps">
+<meta name="twitter:description" content="Custom software, mobile apps, ERP, SaaS, and cloud development in Mumbai, India. Turning ideas into full-scale production apps.">
+<meta name="twitter:image" content="https://runexe.tech/assets/logo.png">
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>(function(){var t=localStorage.getItem('runexe-theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');})();</script>
+<style>
+/* Light mode (default) */
+:root{
+  --red:#A12D2F;--red2:#C94A4D;--red-glow:rgba(161,45,47,.35);
+  --bg:#ffffff;--bg2:#f4f4f6;--surface:rgba(0,0,0,.05);
+  --white:#fff;--black:#111111;
+  --border:rgba(0,0,0,.1);--txt:#1C1C24;--mid:#4A4A58;--light:#71717A;
+  --glass:rgba(255,255,255,.78);--glass-border:rgba(0,0,0,.08);
+  --shadow:0 20px 50px rgba(0,0,0,.08);
+  --nav-bg:rgba(255,255,255,.92);--nav-shadow:rgba(0,0,0,.06);
+  --nav-fg:#1C1C24;--hamburger-fg:#1C1C24;
+  --grid-line:rgba(161,45,47,.1);--hero-blob:rgba(161,45,47,.12);
+  --mouse-glow-bg:radial-gradient(circle,rgba(161,45,47,.07) 0%,transparent 65%);
+  --three-opacity:.28;--cc-head-bg:rgba(0,0,0,.03);
+  --input-bg:#ffffff;--proc-num:rgba(0,0,0,.04);
+  --final-bg:#111111;--final-title:#ffffff;--final-sub:rgba(255,255,255,.55);
+  --footer-bg:#0a0a0a;--footer-text:rgba(255,255,255,.35);--footer-muted:rgba(255,255,255,.2);
+  --footer-heading:rgba(255,255,255,.2);--footer-link-hover:#ffffff;
+  --radius:20px;--fhead:'Sora',system-ui,sans-serif;--fbody:'Sora',system-ui,sans-serif;
+  color-scheme:light;
+}
+/* Dark mode */
+[data-theme="dark"]{
+  --red-glow:rgba(161,45,47,.45);
+  --bg:#08080a;--bg2:#0e0e12;--surface:rgba(255,255,255,.04);
+  --border:rgba(255,255,255,.08);--txt:#E8E8ED;--mid:#A0A0AE;--light:#71717A;
+  --glass:rgba(255,255,255,.03);--glass-border:rgba(255,255,255,.1);
+  --shadow:0 24px 64px rgba(0,0,0,.45);
+  --nav-bg:rgba(8,8,10,.78);--nav-shadow:rgba(0,0,0,.4);
+  --nav-fg:#E8E8ED;--hamburger-fg:#E8E8ED;
+  --grid-line:rgba(161,45,47,.08);--hero-blob:rgba(161,45,47,.18);
+  --mouse-glow-bg:radial-gradient(circle,rgba(161,45,47,.12) 0%,transparent 65%);
+  --three-opacity:.55;--cc-head-bg:rgba(255,255,255,.04);
+  --input-bg:rgba(255,255,255,.03);--proc-num:rgba(255,255,255,.04);
+  --final-bg:var(--bg);--final-title:#ffffff;--final-sub:rgba(255,255,255,.4);
+  color-scheme:dark;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--fbody);background:var(--bg);color:var(--txt);overflow-x:hidden;transition:background-color .4s ease,color .4s ease;}
+body.has-cur{cursor:none;}
+h1,h2,h3,.sec-title,.why-title,.contact-title,.final-title,.nl-txt,.ft-brand-name,.stat-num,.step-title,.svc-name,.pc-name,.proc-title{font-family:var(--fhead);font-weight:600;}
+
+/* 3D BG + GLOW */
+#three-canvas{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:var(--three-opacity);transition:opacity .4s ease;}
+#mouse-glow{position:fixed;left:0;top:0;width:480px;height:480px;border-radius:50%;pointer-events:none;z-index:1;will-change:transform;transform:translate3d(-50%,-50%,0);background:var(--mouse-glow-bg);transition:opacity .4s,background .4s;opacity:0;}
+body.loaded #mouse-glow{opacity:1;}
+.grad-orb{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none;animation:orbDrift 12s ease-in-out infinite;}
+@keyframes orbDrift{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,-20px)}}
+.animated-grad{background:linear-gradient(135deg,var(--red),#6b1a1c,#1a1a2e,var(--red2));background-size:300% 300%;animation:gradShift 8s ease infinite;}
+@keyframes gradShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+
+/* CURSOR */
+#cur{position:fixed;left:0;top:0;width:8px;height:8px;background:var(--red2);border-radius:50%;pointer-events:none;z-index:9999;will-change:transform;transform:translate3d(-50%,-50%,0);}
+[data-theme="dark"] #cur{mix-blend-mode:screen;}
+#curR{position:fixed;left:0;top:0;width:36px;height:36px;border:1.5px solid rgba(201,74,77,.35);border-radius:50%;pointer-events:none;z-index:9998;will-change:transform;transform:translate3d(-50%,-50%,0);}
+body.has-cur.cur-over-link #cur{transform:translate3d(-50%,-50%,0) scale(2.5);background:var(--red-glow);}
+
+/* LOADER */
+#loader{position:fixed;inset:0;background:var(--bg);z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.25rem;}
+.ldr-logo{width:140px;height:auto;opacity:0;transform:scale(.9);transition:opacity .5s,transform .5s;}
+.ldr-logo.show{opacity:1;transform:scale(1);}
+.ldr-bar{width:180px;height:2px;background:var(--border);border-radius:2px;overflow:hidden;opacity:0;transition:opacity .3s .3s;}
+.ldr-bar.show{opacity:1;}
+.ldr-fill{height:100%;width:0;background:linear-gradient(90deg,var(--red),var(--red2));border-radius:2px;transition:width 2s cubic-bezier(.4,0,.2,1);}
+.ldr-sub{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--light);opacity:0;transition:opacity .3s .4s;}
+.ldr-sub.show{opacity:1;}
+
+/* GLASS + TILT CARDS */
+.glass{background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--glass-border);border-radius:var(--radius);box-shadow:var(--shadow);position:relative;transition:box-shadow .15s,border-color .15s;}
+.glass:not(.tilt-card){transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .15s,border-color .15s;}
+.glass::before{content:'';position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:linear-gradient(135deg,rgba(161,45,47,.5),transparent,rgba(201,74,77,.3),transparent);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .4s;pointer-events:none;}
+.glass:hover::before{opacity:1;}
+.glass:hover{border-color:rgba(161,45,47,.35);box-shadow:0 32px 80px rgba(161,45,47,.15),var(--shadow);}
+.tilt-card{transform-style:preserve-3d;}
+.parallax-layer{will-change:transform;}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:.85rem 5%;display:flex;align-items:center;justify-content:space-between;background:var(--nav-bg);backdrop-filter:blur(20px);border-bottom:1px solid transparent;transition:background .4s,border-color .3s,box-shadow .3s;}
+nav.sc{border-bottom-color:var(--border);box-shadow:0 4px 32px var(--nav-shadow);}
+.nl{display:flex;align-items:center;gap:10px;text-decoration:none;}
+.nl-ico{width:42px;height:auto;display:block;}
+.nl-txt{font-size:1.05rem;font-weight:700;color:var(--nav-fg);transition:color .4s;}
+.nl-txt .red{color:var(--red2);}
+.nm{display:flex;align-items:center;gap:1.25rem;list-style:none;}
+.nm a{font-size:.8125rem;color:var(--mid);text-decoration:none;transition:color .2s;}
+.nm a:hover,.nm a.active{color:var(--red2);}
+.nm a.active{font-weight:600;}
+.nav-end{display:flex;align-items:center;gap:1.25rem;}
+.theme-toggle{width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.06);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;transition:background .25s,border-color .25s,box-shadow .25s;flex-shrink:0;}
+.theme-toggle:hover{border-color:rgba(161,45,47,.5);background:rgba(161,45,47,.15);box-shadow:0 4px 20px rgba(161,45,47,.2);}
+.theme-toggle svg{width:16px;height:16px;}
+.theme-toggle .ti-sun{color:#F5A623;}
+.theme-toggle .ti-sun svg circle{fill:currentColor;stroke:none;}
+.theme-toggle .ti-sun svg path{stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;}
+.theme-toggle .ti-moon{color:#C9D1E0;}
+.theme-toggle .ti-moon svg path{fill:currentColor;stroke:none;}
+[data-theme="light"] .theme-toggle .ti-sun{display:none;}
+[data-theme="light"] .theme-toggle .ti-moon{display:flex;}
+[data-theme="dark"] .theme-toggle .ti-moon{display:none;}
+[data-theme="dark"] .theme-toggle .ti-sun{display:flex;}
+.ncta{background:linear-gradient(135deg,var(--red),var(--red2));color:#fff!important;padding:.5rem 1.4rem;border-radius:100px;box-shadow:0 4px 24px rgba(161,45,47,.35);transition:box-shadow .2s,transform .2s!important;}
+.ncta:hover{box-shadow:0 8px 32px rgba(161,45,47,.5)!important;}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px;}
+.hamburger span{width:22px;height:2px;background:var(--hamburger-fg);border-radius:2px;transition:.3s,background .4s;}
+.mob-menu{display:none;position:fixed;top:65px;left:0;right:0;background:var(--bg2);border-bottom:1px solid var(--border);padding:1.5rem 5%;flex-direction:column;gap:1rem;z-index:999;}
+.mob-menu a{font-size:1rem;color:var(--mid);text-decoration:none;}
+.mob-menu a.active{color:var(--red2);font-weight:600;}
+.mob-menu .mcta{background:var(--red);color:white;padding:.75rem 1.5rem;border-radius:100px;text-align:center;}
+
+/* HERO */
+#hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:7rem 5% 4rem;gap:3rem;position:relative;overflow:hidden;z-index:2;}
+.hero-bg{position:absolute;inset:0;pointer-events:none;}
+.hero-bg-grid{position:absolute;inset:0;background-image:linear-gradient(var(--grid-line) 1px,transparent 1px),linear-gradient(90deg,var(--grid-line) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse 80% 70% at 50% 50%,black,transparent);}
+.hero-bg-blob{position:absolute;right:-10%;top:5%;width:60vw;height:80vh;background:radial-gradient(ellipse,var(--hero-blob) 0%,transparent 65%);}
+.hero-l{position:relative;z-index:2;padding-left:1.25rem;border-left:3px solid transparent;border-image:linear-gradient(180deg,var(--red2),transparent) 1;}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(161,45,47,.1);border:1px solid rgba(161,45,47,.22);border-radius:100px;padding:.4rem 1rem;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--red2);margin-bottom:1.5rem;opacity:0;transform:translateY(10px);}
+.hero-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--red2);animation:pulse 4s ease-in-out infinite;box-shadow:0 0 10px var(--red-glow);flex-shrink:0;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.65;transform:scale(.88)}}
+h1{font-size:clamp(2.5rem,4.5vw,4.2rem);font-weight:700;line-height:1.08;letter-spacing:-.02em;margin-bottom:1.25rem;position:relative;}
+h1::after{content:'';display:block;width:64px;height:3px;margin-top:1rem;background:linear-gradient(90deg,var(--red2),transparent);border-radius:2px;}
+h1 .ln{display:block;overflow:hidden;}
+h1 .wd{display:inline-block;transform:translateY(100%);opacity:0;}
+h1 em{font-style:normal;background:linear-gradient(135deg,var(--red2),#ff6b6e);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.hero-sub{font-size:1.05rem;line-height:1.8;color:var(--mid);margin-bottom:2.25rem;max-width:480px;opacity:0;transform:translateY(14px);}
+.hero-btns{display:flex;gap:.875rem;flex-wrap:wrap;opacity:0;transform:translateY(14px);}
+.hero-trust{display:flex;align-items:center;gap:1rem;margin-top:2rem;opacity:0;}
+.trust-avs{display:flex;}
+.av{width:32px;height:32px;border-radius:50%;border:2px solid var(--bg);background:var(--surface);display:flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:600;color:var(--mid);margin-left:-8px;}
+.av:first-child{margin-left:0;}
+.trust-txt{font-size:.78rem;color:var(--light);}
+.trust-txt strong{color:var(--txt);font-weight:600;}
+
+.hero-r{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;}
+.hero-visual{position:relative;width:100%;max-width:480px;contain:layout style;}
+.hv-phone-wrap{position:relative;display:flex;justify-content:center;will-change:transform;}
+.hv-phone{width:200px;height:400px;border:2px solid rgba(255,255,255,.12);border-radius:36px;background:#111;box-shadow:0 40px 80px rgba(0,0,0,.5),0 0 60px rgba(161,45,47,.15);position:relative;z-index:3;will-change:transform;}
+.hv-screen{position:absolute;inset:8px;border-radius:28px;overflow:hidden;background:#fff;}
+.hv-notch{position:absolute;top:0;left:50%;transform:translateX(-50%);width:60px;height:5px;background:#111;border-radius:0 0 8px 8px;z-index:10;}
+.hs-inner{padding:1rem .75rem;display:flex;flex-direction:column;gap:.5rem;}
+.hs-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:2px;}
+.hs-app{font-size:.7rem;font-weight:700;color:#111;}
+.hs-dot{width:7px;height:7px;border-radius:50%;background:var(--red);}
+.hs-card{background:linear-gradient(135deg,var(--red),#8B2426);border-radius:10px;padding:.75rem;color:white;}
+.hs-cl{font-size:.55rem;opacity:.7;margin-bottom:1px;}
+.hs-cv{font-size:1rem;font-weight:700;}
+.hs-row2{display:grid;grid-template-columns:1fr 1fr;gap:.4rem;}
+.hs-mini{background:#f3f3f3;border-radius:7px;padding:.5rem;}
+.hs-ml{font-size:.5rem;color:#888;margin-bottom:2px;}
+.hs-mv{font-size:.72rem;font-weight:700;color:#222;}
+.hs-bar-wrap{background:#f3f3f3;border-radius:7px;padding:.5rem;}
+.hs-bar-lbl{font-size:.5rem;color:#888;margin-bottom:4px;}
+.hs-bars{display:flex;flex-direction:column;gap:3px;}
+.hs-b{height:4px;border-radius:3px;background:var(--red);}
+.hs-list{display:flex;flex-direction:column;gap:.3rem;}
+.hs-item{display:flex;align-items:center;gap:.35rem;background:#f3f3f3;border-radius:6px;padding:.3rem .45rem;}
+.hs-ic{width:14px;height:14px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:.5rem;flex-shrink:0;}
+.hs-it{font-size:.52rem;font-weight:500;color:#222;}
+.hs-is{font-size:.45rem;color:#888;}
+.hs-badge{font-size:.45rem;padding:1px 4px;border-radius:3px;margin-left:auto;white-space:nowrap;font-weight:600;}
+
+.hv-float{position:absolute;background:rgba(255,255,255,.96);border:1px solid var(--glass-border);border-left:3px solid var(--red2);border-radius:16px;padding:.75rem 1rem;box-shadow:0 8px 32px rgba(0,0,0,.08),var(--shadow);display:flex;align-items:center;gap:.625rem;white-space:nowrap;will-change:transform;transform:translate3d(0,0,0);}
+[data-theme="dark"] .hv-float{background:rgba(16,16,20,.96);}
+.hv-float-1{top:20%;right:-15%;}
+.hv-float-2{bottom:20%;left:-18%;}
+.hv-float-3{top:50%;right:-22%;}
+.hv-float:hover{box-shadow:0 12px 36px rgba(161,45,47,.18),var(--shadow);border-color:rgba(161,45,47,.3);border-left-color:var(--red2);}
+.fl-ico{width:32px;height:32px;border-radius:10px;background:rgba(161,45,47,.1);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.fl-ico svg{width:16px;height:16px;stroke:var(--red2);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+.fl-t{font-size:.72rem;font-weight:600;color:var(--txt);}
+.fl-s{font-size:.62rem;color:var(--light);}
+.hv-bg-circle{position:absolute;border-radius:50%;pointer-events:none;}
+.hv-c1{width:300px;height:300px;background:radial-gradient(circle,rgba(161,45,47,.1),transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);z-index:0;}
+.hv-ring{position:absolute;border-radius:50%;border:1px solid rgba(161,45,47,.12);pointer-events:none;z-index:1;top:50%;left:50%;transform:translate(-50%,-50%);}
+.hv-ring-1{width:340px;height:340px;animation:ringPulse 6s ease-in-out infinite;}
+.hv-ring-2{width:420px;height:420px;border-color:rgba(161,45,47,.07);animation:ringPulse 6s ease-in-out infinite 1.5s;}
+@keyframes ringPulse{0%,100%{opacity:.6;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.04)}}
+
+/* BUTTONS */
+.btn-r{background:linear-gradient(135deg,var(--red),var(--red2));color:#fff;padding:.875rem 1.875rem;border-radius:100px;font-size:.9375rem;font-weight:500;text-decoration:none;display:inline-block;transition:box-shadow .12s,transform .1s;border:none;cursor:pointer;box-shadow:0 8px 32px rgba(161,45,47,.35);position:relative;}
+.btn-r:hover{box-shadow:0 12px 40px rgba(161,45,47,.5);transform:translate3d(0,-2px,0);}
+.btn-b{background:transparent;color:var(--txt);padding:.875rem 1.875rem;border-radius:100px;font-size:.9375rem;font-weight:500;text-decoration:none;display:inline-block;border:1.5px solid var(--border);transition:border-color .12s,box-shadow .12s,transform .1s;cursor:pointer;}
+.btn-b:hover{border-color:rgba(161,45,47,.5);box-shadow:0 0 24px rgba(161,45,47,.15);transform:translate3d(0,-2px,0);}
+.magnetic{position:relative;}
+
+/* MARQUEE */
+.marquee-sec{padding:1.5rem 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;background:var(--bg2);position:relative;z-index:2;}
+.marquee-track{display:flex;gap:3rem;width:max-content;will-change:transform;}
+.mq-item{display:flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:500;color:var(--light);white-space:nowrap;}
+.mq-item span{font-size:.9rem;}
+
+/* STATS */
+.stats{padding:4rem 5%;background:var(--bg);position:relative;z-index:2;}
+.stats-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center;}
+.stat-num{font-size:2.75rem;font-weight:700;letter-spacing:-.02em;line-height:1;}
+.stat-num .r{color:var(--red2);}
+.stat-lbl{font-size:.8rem;color:var(--light);margin-top:.25rem;}
+
+/* HOW IT WORKS */
+.hiw{padding:7rem 5%;background:var(--bg2);position:relative;z-index:2;}
+.sec-hd{text-align:center;margin-bottom:4rem;}
+.sec-eyebrow{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--red2);margin-bottom:.75rem;display:flex;align-items:center;justify-content:center;gap:.5rem;}
+.sec-eyebrow::before,.sec-eyebrow::after{content:'';width:18px;height:1px;background:var(--red2);}
+.sec-title{font-size:clamp(1.875rem,3vw,2.75rem);font-weight:700;letter-spacing:-.02em;line-height:1.15;}
+.sec-title em{font-style:normal;color:var(--red2);}
+.sec-sub{font-size:1rem;color:var(--mid);max-width:520px;margin:.875rem auto 0;line-height:1.75;}
+.domains .sec-eyebrow,.process .sec-eyebrow{color:var(--red2);}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;max-width:1100px;margin:0 auto;position:relative;}
+.steps::before{content:'';position:absolute;top:2.25rem;left:12.5%;right:12.5%;height:1px;background:var(--border);z-index:0;}
+.step{text-align:center;position:relative;z-index:1;}
+.step-num{width:46px;height:46px;border-radius:50%;background:var(--glass);border:1px solid var(--glass-border);display:flex;align-items:center;justify-content:center;font-size:.875rem;font-weight:700;color:var(--red2);margin:0 auto 1.25rem;transition:background .3s,border-color .3s,box-shadow .3s;}
+.step:hover .step-num{background:linear-gradient(135deg,var(--red),var(--red2));border-color:transparent;color:white;box-shadow:0 0 24px var(--red-glow);}
+.step-ico{font-size:1.5rem;margin-bottom:.875rem;}
+.step-title{font-size:1.0625rem;font-weight:700;margin-bottom:.5rem;}
+.step-desc{font-size:.845rem;color:var(--mid);line-height:1.65;}
+
+/* SERVICES */
+.services{padding:7rem 5%;background:var(--bg);position:relative;z-index:2;}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;max-width:1100px;margin:0 auto;}
+.svc{padding:2rem;}
+.svc-ico{font-size:2rem;margin-bottom:1rem;}
+.svc-name{font-size:1.125rem;font-weight:700;margin-bottom:.5rem;}
+.svc-desc{font-size:.875rem;color:var(--mid);line-height:1.65;margin-bottom:1rem;}
+.svc-tags{display:flex;flex-wrap:wrap;gap:.35rem;}
+.svc-tag{font-size:.65rem;letter-spacing:.06em;text-transform:uppercase;background:rgba(161,45,47,.15);color:var(--red2);padding:.2rem .55rem;border-radius:100px;border:1px solid rgba(161,45,47,.2);}
+
+/* DOMAINS */
+.domains{padding:7rem 5%;background:var(--bg2);position:relative;z-index:2;}
+.domain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:20px;overflow:hidden;max-width:1000px;margin:3rem auto 0;}
+.domain-item{background:var(--bg2);padding:2rem 1.75rem;transition:background .25s;}
+.domain-item:hover{background:rgba(161,45,47,.06);}
+.di-ico{font-size:1.75rem;margin-bottom:.875rem;}
+.di-name{font-size:1rem;font-weight:700;color:var(--txt);margin-bottom:.375rem;}
+.di-desc{font-size:.8rem;color:var(--light);line-height:1.6;}
+
+/* WHY US */
+.why{padding:7rem 5%;background:var(--bg);position:relative;z-index:2;}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;max-width:1100px;margin:0 auto;}
+.why-l .sec-eyebrow{justify-content:flex-start;}
+.why-l .sec-eyebrow::before{display:none;}
+.why-l .sec-eyebrow::after{display:none;}
+.why-l .sec-eyebrow{color:var(--red2);}
+.why-title{font-size:clamp(1.75rem,3vw,2.625rem);font-weight:700;letter-spacing:-.02em;line-height:1.15;margin-bottom:1rem;}
+.why-title em{font-style:normal;color:var(--red2);}
+.compare-card{overflow:hidden;}
+.cc-head{display:grid;grid-template-columns:1fr 1fr 1fr;padding:.875rem 1.25rem;background:var(--cc-head-bg);border-bottom:1px solid var(--border);}
+.cc-col.rxe{color:var(--red2);}
+.cc-yes{color:var(--red2);font-weight:600;}
+.why-body{font-size:1rem;color:var(--mid);line-height:1.8;margin-bottom:2rem;}
+.why-pts{display:flex;flex-direction:column;gap:.875rem;}
+.wp{display:flex;align-items:flex-start;gap:.875rem;}
+.wp-ico{width:36px;height:36px;border-radius:12px;background:rgba(161,45,47,.12);display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0;}
+.wp-txt strong{font-size:.9375rem;font-weight:600;display:block;margin-bottom:.15rem;}
+.wp-txt span{font-size:.845rem;color:var(--mid);}
+.why-r{position:relative;}
+.cc-col{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--light);}
+.cc-row{display:grid;grid-template-columns:1fr 1fr 1fr;padding:.875rem 1.25rem;border-bottom:1px solid var(--border);font-size:.875rem;opacity:0;transform:translateX(-8px);transition:.35s;}
+.cc-row:last-child{border-bottom:none;}
+.cc-row.vi{opacity:1;transform:none;}
+.cc-lbl{color:var(--txt);font-weight:500;}
+.cc-no{color:var(--light);}
+.pc-desc{font-size:.845rem;color:var(--mid);line-height:1.6;margin-bottom:1rem;}
+.pc-stats{display:flex;gap:1.5rem;}
+.pcs-l{font-size:.65rem;color:var(--light);}
+.tc-author{display:flex;align-items:center;gap:.75rem;}
+.tc-name{font-size:.875rem;font-weight:600;}
+.tc-role{font-size:.78rem;color:var(--light);}
+.proc-ico{font-size:1.5rem;margin-bottom:.875rem;}
+.proc-days{display:inline-block;font-size:.65rem;letter-spacing:.08em;text-transform:uppercase;background:rgba(161,45,47,.15);padding:.2rem .6rem;border-radius:100px;margin-top:.625rem;}
+.tech-grid{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;max-width:900px;margin:3rem auto 0;}
+.tp-ico{font-size:1rem;}
+.final-blob{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:60vw;height:60vw;background:radial-gradient(ellipse,rgba(161,45,47,.2),transparent 65%);pointer-events:none;}
+.final-sub{font-size:1.0625rem;color:var(--final-sub);max-width:400px;margin:0 auto 2.5rem;line-height:1.7;position:relative;z-index:1;}
+.final-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;position:relative;z-index:1;}
+.btn-w{background:white;color:var(--black);padding:.875rem 2rem;border-radius:100px;font-size:.9375rem;font-weight:500;text-decoration:none;display:inline-block;transition:transform .15s,box-shadow .15s;}
+.btn-ow{background:transparent;color:white;padding:.875rem 2rem;border-radius:100px;font-size:.9375rem;font-weight:500;text-decoration:none;display:inline-block;border:1.5px solid rgba(255,255,255,.2);transition:border-color .2s,transform .15s,box-shadow .15s;}
+.contact-inner{display:grid;grid-template-columns:1fr 1.2fr;gap:4rem;max-width:1000px;margin:0 auto;}
+.ci-l .sec-eyebrow{justify-content:flex-start;}
+.ci-l .sec-eyebrow::before,.ci-l .sec-eyebrow::after{display:none;}
+.contact-body{font-size:.9375rem;color:var(--mid);line-height:1.75;margin-bottom:2rem;}
+.contact-info{display:flex;flex-direction:column;gap:1rem;}
+.ci-item{display:flex;align-items:center;gap:.75rem;font-size:.9rem;}
+.ci-icon{width:36px;height:36px;border-radius:12px;background:rgba(161,45,47,.12);display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0;}
+.ci-text a{color:var(--txt);text-decoration:none;}
+.ci-label{font-size:.7rem;color:var(--light);letter-spacing:.05em;}
+.fg{margin-bottom:1rem;}
+.fr2{display:grid;grid-template-columns:1fr 1fr;gap:.875rem;}
+label{display:block;font-size:.78rem;font-weight:600;color:var(--txt);margin-bottom:.35rem;}
+textarea{height:90px;resize:none;}
+@media(max-width:960px),(pointer:coarse){#cur,#curR,#mouse-glow,#three-canvas{display:none!important;}body.has-cur{cursor:auto;}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;}#three-canvas,#mouse-glow{display:none!important;}}
+.portfolio{padding:7rem 5%;background:var(--bg2);position:relative;z-index:2;}
+.port-scroll{display:flex;gap:1.5rem;overflow-x:auto;scrollbar-width:none;padding:.5rem 5% 1.5rem;margin:0 -5%;margin-top:2.5rem;}
+.port-scroll::-webkit-scrollbar{display:none;}
+.pc{flex-shrink:0;width:360px;overflow:hidden;}
+.pc-img{height:175px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;}
+.pc-big{font-size:4rem;font-weight:700;color:rgba(255,255,255,.15);}
+.pc-body{padding:1.375rem;}
+.pc-tag{font-size:.65rem;letter-spacing:.08em;text-transform:uppercase;color:var(--red2);background:rgba(161,45,47,.15);padding:.18rem .55rem;border-radius:100px;display:inline-block;margin-bottom:.6rem;border:1px solid rgba(161,45,47,.2);}
+.pc-name{font-size:1.075rem;font-weight:700;margin-bottom:.375rem;}
+.pcs-v{font-size:1.0625rem;font-weight:700;color:var(--red2);}
+
+/* TESTIMONIALS */
+.testi{padding:7rem 5%;background:var(--bg);position:relative;z-index:2;}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;max-width:1100px;margin:3rem auto 0;}
+.tc{padding:1.75rem;}
+.tc-stars{color:var(--red2);font-size:.875rem;margin-bottom:1rem;letter-spacing:2px;}
+.tc-quote{font-size:.9375rem;color:var(--mid);line-height:1.75;margin-bottom:1.25rem;font-style:italic;}
+.tc-av{width:38px;height:38px;border-radius:50%;background:rgba(161,45,47,.15);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.875rem;color:var(--red2);}
+
+/* PROCESS */
+.process{padding:7rem 5%;background:var(--bg2);position:relative;z-index:2;}
+.proc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:20px;overflow:hidden;max-width:900px;margin:3rem auto 0;}
+.proc-item{background:var(--bg2);padding:2.25rem 2rem;position:relative;}
+.proc-item::after{content:attr(data-n);position:absolute;top:1.5rem;right:1.75rem;font-size:2.5rem;font-weight:700;color:var(--proc-num);}
+.proc-title{color:var(--txt);}
+.proc-desc{color:var(--mid);}
+.proc-days{color:var(--red2);}
+
+/* TECH */
+.tech-sec{padding:7rem 5%;background:var(--bg);position:relative;z-index:2;}
+.tech-pill{display:inline-flex;align-items:center;gap:.5rem;background:var(--glass);border:1px solid var(--glass-border);border-radius:100px;padding:.5rem 1.125rem;font-size:.875rem;font-weight:500;color:var(--txt);transition:border-color .2s,transform .2s,color .2s,box-shadow .2s;cursor:pointer;}
+.tech-pill:hover{border-color:rgba(161,45,47,.5);color:var(--red2);transform:translateY(-3px);box-shadow:0 8px 24px rgba(161,45,47,.15);}
+
+/* CTA FINAL */
+.final{padding:9rem 5%;background:var(--final-bg);text-align:center;position:relative;overflow:hidden;z-index:2;transition:background .4s ease;}
+.final-title{font-size:clamp(2.5rem,5vw,4rem);font-weight:700;letter-spacing:-.02em;color:var(--final-title);line-height:1.08;margin-bottom:1.25rem;position:relative;z-index:1;transition:color .4s ease;}
+.btn-w{box-shadow:0 8px 32px rgba(255,255,255,.15);}
+.btn-w:hover{box-shadow:0 12px 40px rgba(255,255,255,.25);}
+.btn-ow:hover{box-shadow:0 0 24px rgba(161,45,47,.2);}
+
+/* CONTACT */
+.contact{padding:7rem 5%;background:var(--bg2);position:relative;z-index:2;}
+.contact-title{font-size:clamp(1.75rem,3vw,2.5rem);font-weight:700;letter-spacing:-.02em;line-height:1.2;margin-bottom:1rem;}
+.contact-title em{font-style:normal;color:var(--red2);}
+.ci-text a:hover{color:var(--red2);}
+.contact-form{padding:2.25rem;}
+input,select,textarea{width:100%;padding:.75rem 1rem;border:1.5px solid var(--border);border-radius:12px;font-family:var(--fbody);font-size:.875rem;color:var(--txt);background:var(--input-bg);outline:none;transition:border-color .2s,box-shadow .2s,background .4s;}
+input:focus,select:focus,textarea:focus{border-color:rgba(161,45,47,.5);box-shadow:0 0 0 3px rgba(161,45,47,.12);}
+.fbtn{width:100%;padding:.9375rem;background:linear-gradient(135deg,var(--red),var(--red2));color:white;border:none;border-radius:100px;font-family:var(--fbody);font-size:.9375rem;font-weight:600;cursor:pointer;transition:box-shadow .2s;margin-top:.25rem;box-shadow:0 8px 32px rgba(161,45,47,.3);}
+.fbtn:hover{box-shadow:0 12px 40px rgba(161,45,47,.45);}
+.social-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem;}
+.social-link{display:inline-flex;align-items:center;gap:.35rem;padding:.4rem .75rem;border-radius:100px;background:var(--glass);border:1px solid var(--border);font-size:.75rem;color:var(--mid);text-decoration:none;transition:border-color .2s,color .2s,box-shadow .2s;}
+.social-link:hover{border-color:rgba(161,45,47,.4);color:var(--red2);box-shadow:0 0 16px rgba(161,45,47,.15);}
+
+/* FOOTER */
+footer{background:var(--footer-bg);padding:4rem 5% 2rem;transition:background .4s ease;}
+.ft{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:3rem;padding-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,.06);margin-bottom:2rem;}
+.ft-brand{}
+.ft-logo-row{display:flex;align-items:center;gap:.625rem;margin-bottom:.75rem;}
+.ft-brand-name{font-size:1.125rem;font-weight:700;color:var(--footer-link-hover);}
+.ft-brand-name .red{color:var(--red);}
+.ft-brand-tag{font-size:.845rem;color:var(--footer-text);line-height:1.65;max-width:210px;}
+.ft-socials{display:flex;gap:.5rem;margin-top:1.25rem;}
+.ft-soc{width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;color:var(--footer-text);font-size:.75rem;text-decoration:none;transition:background .2s,color .2s;}
+.ft-soc:hover{background:rgba(161,45,47,.3);color:var(--footer-link-hover);}
+.ft-col-t{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--footer-heading);margin-bottom:1.125rem;}
+.ft-links{list-style:none;display:flex;flex-direction:column;gap:.5rem;}
+.ft-links a{font-size:.845rem;color:var(--footer-text);text-decoration:none;transition:color .2s;}
+.ft-links a:hover{color:var(--footer-link-hover);}
+.ft-bottom{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;font-size:.78rem;color:var(--footer-muted);flex-wrap:wrap;}
+.ft-bottom-mid{flex:1;text-align:center;}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s ease;}
+.rv.in{opacity:1;transform:none;}
+
+/* RESPONSIVE */
+@media(max-width:960px){
+  #hero{grid-template-columns:1fr;padding:6rem 5% 3rem;text-align:center;}
+  .hero-sub{margin:0 auto 2rem;}
+  .hero-btns{justify-content:center;}
+  .hero-trust{justify-content:center;}
+  .hero-r{display:none;}
+  .stats-inner{grid-template-columns:1fr 1fr;}
+  .steps{grid-template-columns:1fr 1fr;}
+  .steps::before{display:none;}
+  .svc-grid{grid-template-columns:1fr;}
+  .domain-grid{grid-template-columns:1fr 1fr;}
+  .why-grid{grid-template-columns:1fr;}
+  .testi-grid{grid-template-columns:1fr;}
+  .proc-grid{grid-template-columns:1fr;}
+  .contact-inner{grid-template-columns:1fr;}
+  .ft{grid-template-columns:1fr 1fr;}
+  .hamburger{display:flex;}
+  .nm{display:none;}
+  .nav-end{gap:.75rem;}
+  .ft-bottom{flex-direction:column;text-align:center;gap:1rem;}
+  .ft-bottom-mid{flex:none;}
+  #hero .hero-l{padding-left:0;border-left:none;border-top:3px solid transparent;border-image:linear-gradient(90deg,var(--red2),transparent) 1;padding-top:1rem;}
+  h1::after{margin-left:auto;margin-right:auto;}
+}
+.ci-text address{font-style:normal;color:var(--txt);}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://runexe.tech/#organization",
+      "name": "RunExe Technology",
+      "url": "https://runexe.tech/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://runexe.tech/assets/logo.png"
+      },
+      "email": "info@runexe.tech",
+      "telephone": "+91-9554022084",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bhandup West",
+        "addressLocality": "Mumbai",
+        "postalCode": "400078",
+        "addressRegion": "MH",
+        "addressCountry": "IN"
+      },
+      "sameAs": [
+        "https://instagram.com/runexe",
+        "https://facebook.com/runexe",
+        "https://linkedin.com/company/runexe",
+        "https://x.com/runexe"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://runexe.tech/#website",
+      "name": "RunExe Technology",
+      "url": "https://runexe.tech/",
+      "description": "RunExe Technology builds custom software, mobile apps, ERP, SaaS, and cloud platforms in Mumbai, India — from idea to production.",
+      "publisher": { "@id": "https://runexe.tech/#organization" },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://runexe.tech/#service",
+      "name": "RunExe Technology",
+      "url": "https://runexe.tech/",
+      "telephone": "+91-9554022084",
+      "email": "info@runexe.tech",
+      "image": "https://runexe.tech/assets/logo.png",
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "serviceType": [
+        "Software Development",
+        "Mobile App Development",
+        "Enterprise ERP",
+        "SaaS Development",
+        "Cloud and DevOps"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bhandup West",
+        "addressLocality": "Mumbai",
+        "postalCode": "400078",
+        "addressRegion": "MH",
+        "addressCountry": "IN"
+      },
+      "parentOrganization": { "@id": "https://runexe.tech/#organization" }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<canvas id="three-canvas" aria-hidden="true"></canvas>
+<div id="mouse-glow" aria-hidden="true"></div>
+<div id="cur"></div>
+<div id="curR"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <img class="ldr-logo" id="ldrLogo" src="assets/logo.png" alt="RunExe Technology" width="140" height="140">
+  <div class="ldr-sub" id="ldrSub">Technology</div>
+  <div class="ldr-bar" id="ldrBar"><div class="ldr-fill" id="ldrFill"></div></div>
+</div>
+
+<!-- NAV -->
+<nav id="nb">
+  <a href="index.html" class="nl">
+    <img class="nl-ico" src="assets/logo.png" alt="RunExe" width="42" height="42" loading="eager">
+    <span class="nl-txt"><span>Run</span><span class="red">Exe</span></span>
+  </a>
+  <div class="nav-end">
+  <ul class="nm">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="tools.html">Tools</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="careers.html">Careers</a></li>
+    <li><a href="contact.html" class="ncta magnetic">Contact Us</a></li>
+  </ul>
+  <button class="hamburger" id="hbg" onclick="toggleMob()">
+    <span></span><span></span><span></span>
+  </button>
+  </div>
+</nav>
+<div class="mob-menu" id="mobMenu">
+  <a href="index.html" class="active" onclick="toggleMob()">Home</a>
+  <a href="about.html" onclick="toggleMob()">About</a>
+  <a href="services.html" onclick="toggleMob()">Services</a>
+  <a href="portfolio.html" onclick="toggleMob()">Portfolio</a>
+  <a href="tools.html" onclick="toggleMob()">Tools</a>
+  <a href="blog.html" onclick="toggleMob()">Blog</a>
+  <a href="careers.html" onclick="toggleMob()">Careers</a>
+  <a href="contact.html" class="mcta" onclick="toggleMob()">Contact Us</a>
+</div>
+
+<main>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-bg-blob grad-orb"></div>
+  </div>
+  <div class="hero-l parallax-layer" data-depth="0.01">
+    <div class="hero-badge">Turning Ideas Into Full-Scale Apps</div>
+    <h1>
+      <span class="ln"><span class="wd">Your Idea,</span></span>
+      <span class="ln"><span class="wd">Our</span>&nbsp;<span class="wd"><em>Engineering</em></span></span>
+      <span class="ln"><span class="wd">Expertise.</span></span>
+    </h1>
+    <p class="hero-sub">RunExe Technology builds enterprise software, mobile apps, automation systems, and cloud platforms — from concept to full-scale production, across every domain.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-r magnetic">Start Your Project →</a>
+      <a href="#portfolio" class="btn-b magnetic">See Our Work</a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-avs">
+        <div class="av">AK</div><div class="av">RS</div><div class="av">PV</div><div class="av">MJ</div>
+      </div>
+      <div class="trust-txt"><strong>120+ projects</strong> delivered across India &amp; beyond</div>
+    </div>
+  </div>
+  <div class="hero-r">
+    <div class="hero-visual">
+      <div class="hv-ring hv-ring-1"></div>
+      <div class="hv-ring hv-ring-2"></div>
+      <div class="hv-c1 hv-bg-circle"></div>
+      <div class="hv-phone-wrap">
+        <div class="hv-phone">
+          <div class="hv-notch"></div>
+          <div class="hv-screen">
+            <div class="hs-inner">
+              <div class="hs-head">
+                <div class="hs-app">RunExe App</div>
+                <div class="hs-dot"></div>
+              </div>
+              <div class="hs-card">
+                <div class="hs-cl">Total Revenue</div>
+                <div class="hs-cv">₹48.2L</div>
+              </div>
+              <div class="hs-row2">
+                <div class="hs-mini"><div class="hs-ml">Orders</div><div class="hs-mv">1,284</div></div>
+                <div class="hs-mini"><div class="hs-ml">Users</div><div class="hs-mv">8,421</div></div>
+              </div>
+              <div class="hs-bar-wrap">
+                <div class="hs-bar-lbl">Weekly Progress</div>
+                <div class="hs-bars">
+                  <div class="hs-b" style="width:80%"></div>
+                  <div class="hs-b" style="width:55%;opacity:.5"></div>
+                  <div class="hs-b" style="width:70%;opacity:.3"></div>
+                </div>
+              </div>
+              <div class="hs-list">
+                <div class="hs-item">
+                  <div class="hs-ic" style="background:rgba(161,45,47,.1)">📦</div>
+                  <div><div class="hs-it">New Order #4821</div><div class="hs-is">2 min ago</div></div>
+                  <span class="hs-badge" style="background:#DCFCE7;color:#166534">Live</span>
+                </div>
+                <div class="hs-item">
+                  <div class="hs-ic" style="background:#EFF6FF">👤</div>
+                  <div><div class="hs-it">User Registered</div><div class="hs-is">18 min ago</div></div>
+                  <span class="hs-badge" style="background:#EFF6FF;color:#1D4ED8">New</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hv-float hv-float-1">
+          <span class="fl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+          <div><div class="fl-t">App Live!</div><div class="fl-s">Deployed to production</div></div>
+        </div>
+        <div class="hv-float hv-float-2">
+          <span class="fl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></span>
+          <div><div class="fl-t">Idea received</div><div class="fl-s">Building started</div></div>
+        </div>
+        <div class="hv-float hv-float-3">
+          <span class="fl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <div><div class="fl-t">Fast Delivery</div><div class="fl-s">8–12 weeks</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-sec">
+  <div class="marquee-track" id="mq"></div>
+</div>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stats-inner">
+    <div class="rv"><div class="stat-num"><span id="s1">0</span><span class="r">+</span></div><div class="stat-lbl">Projects Delivered</div></div>
+    <div class="rv"><div class="stat-num"><span id="s2">0</span><span class="r">+</span></div><div class="stat-lbl">Happy Clients</div></div>
+    <div class="rv"><div class="stat-num"><span id="s3">0</span><span class="r">%</span></div><div class="stat-lbl">Client Satisfaction</div></div>
+    <div class="rv"><div class="stat-num"><span id="s4">0</span><span class="r">+</span></div><div class="stat-lbl">Engineers On Team</div></div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section class="hiw">
+  <div class="sec-hd rv">
+    <div class="sec-eyebrow">How It Works</div>
+    <h2 class="sec-title">From <em>Your Idea</em> to a Live App</h2>
+    <p class="sec-sub">A simple, transparent process — we handle all the complexity so you don't have to.</p>
+  </div>
+  <div class="steps">
+    <div class="step rv">
+      <div class="step-num">01</div>
+      <div class="step-ico">💬</div>
+      <div class="step-title">Tell Us Your Idea</div>
+      <div class="step-desc">Share your vision — even a rough concept or business problem is enough to get started.</div>
+    </div>
+    <div class="step rv">
+      <div class="step-num">02</div>
+      <div class="step-ico">🗺️</div>
+      <div class="step-title">We Plan &amp; Design</div>
+      <div class="step-desc">Our engineers map out the architecture, design the UX, and present a clear roadmap.</div>
+    </div>
+    <div class="step rv">
+      <div class="step-num">03</div>
+      <div class="step-ico">⚙️</div>
+      <div class="step-title">We Build It</div>
+      <div class="step-desc">Full-stack development with regular demos so you always know what's being built.</div>
+    </div>
+    <div class="step rv">
+      <div class="step-num">04</div>
+      <div class="step-ico">🚀</div>
+      <div class="step-title">Launch &amp; Scale</div>
+      <div class="step-desc">We deploy your app, support go-live, and continue as your long-term tech partner.</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="services">
+  <div class="sec-hd rv">
+    <div class="sec-eyebrow">What We Build</div>
+    <h2 class="sec-title">Complete Software <em>Solutions</em></h2>
+    <p class="sec-sub">Every type of software your business needs — built by one expert team.</p>
+  </div>
+  <div class="svc-grid">
+    <div class="svc glass tilt-card rv"><div class="svc-ico">🖥️</div><div class="svc-name">Enterprise Software</div><div class="svc-desc">Custom ERP systems, CRM platforms, admin dashboards and business applications designed for real-world scale.</div><div class="svc-tags"><span class="svc-tag">ERP</span><span class="svc-tag">CRM</span><span class="svc-tag">Admin Panels</span></div></div>
+    <div class="svc glass tilt-card rv"><div class="svc-ico">📱</div><div class="svc-name">Mobile App Development</div><div class="svc-desc">Cross-platform iOS and Android apps with native performance, beautiful UI and seamless backend integration.</div><div class="svc-tags"><span class="svc-tag">Flutter</span><span class="svc-tag">iOS</span><span class="svc-tag">Android</span></div></div>
+    <div class="svc glass tilt-card rv"><div class="svc-ico">🌐</div><div class="svc-name">Web Application</div><div class="svc-desc">Scalable web platforms, SaaS products, customer portals and marketplace solutions built for performance.</div><div class="svc-tags"><span class="svc-tag">SaaS</span><span class="svc-tag">Portals</span><span class="svc-tag">Marketplace</span></div></div>
+    <div class="svc glass tilt-card rv"><div class="svc-ico">🤖</div><div class="svc-name">Process Automation</div><div class="svc-desc">Automate repetitive tasks, workflows and business processes — saving time and reducing human error.</div><div class="svc-tags"><span class="svc-tag">Workflow</span><span class="svc-tag">Bots</span><span class="svc-tag">Scheduling</span></div></div>
+    <div class="svc glass tilt-card rv"><div class="svc-ico">☁️</div><div class="svc-name">Cloud &amp; Infrastructure</div><div class="svc-desc">Cloud-native architecture, microservices, Docker, CI/CD pipelines and managed AWS deployments.</div><div class="svc-tags"><span class="svc-tag">AWS</span><span class="svc-tag">Docker</span><span class="svc-tag">DevOps</span></div></div>
+    <div class="svc glass tilt-card rv"><div class="svc-ico">🔗</div><div class="svc-name">API &amp; Integrations</div><div class="svc-desc">Robust REST/GraphQL APIs, payment gateway integration, third-party services and system connectivity.</div><div class="svc-tags"><span class="svc-tag">REST API</span><span class="svc-tag">Payments</span><span class="svc-tag">Webhooks</span></div></div>
+  </div>
+</section>
+
+<!-- DOMAINS -->
+<section id="domains" class="domains">
+  <div class="sec-hd rv">
+    <div class="sec-eyebrow">All Domains</div>
+    <h2 class="sec-title">We Build Apps in <em>Every Industry</em></h2>
+    <p class="sec-sub">No matter your business domain — we have the expertise to build the right software for it.</p>
+  </div>
+  <div class="domain-grid">
+    <div class="domain-item rv"><div class="di-ico">🛒</div><div class="di-name">E-Commerce &amp; Retail</div><div class="di-desc">Online stores, inventory systems, order management and delivery tracking.</div></div>
+    <div class="domain-item rv"><div class="di-ico">🏥</div><div class="di-name">Healthcare</div><div class="di-desc">Hospital management, patient portals, appointment systems and telemedicine.</div></div>
+    <div class="domain-item rv"><div class="di-ico">🏭</div><div class="di-name">Manufacturing</div><div class="di-desc">Production planning, quality control, MRP and supply chain management.</div></div>
+    <div class="domain-item rv"><div class="di-ico">📚</div><div class="di-name">Education &amp; EdTech</div><div class="di-desc">LMS platforms, student portals, online exam systems and e-learning apps.</div></div>
+    <div class="domain-item rv"><div class="di-ico">💰</div><div class="di-name">Finance &amp; FinTech</div><div class="di-desc">Payment platforms, loan management, accounting software and dashboards.</div></div>
+    <div class="domain-item rv"><div class="di-ico">🚚</div><div class="di-name">Logistics &amp; Transport</div><div class="di-desc">Fleet tracking, route optimization, delivery apps and warehouse management.</div></div>
+    <div class="domain-item rv"><div class="di-ico">🏠</div><div class="di-name">Real Estate</div><div class="di-desc">Property listing portals, CRM for brokers, booking and payment systems.</div></div>
+    <div class="domain-item rv"><div class="di-ico">🍽️</div><div class="di-name">Food &amp; Restaurant</div><div class="di-desc">POS systems, food delivery apps, kitchen management and loyalty platforms.</div></div>
+    <div class="domain-item rv"><div class="di-ico">⚡</div><div class="di-name">Any Idea You Have</div><div class="di-desc">If it can be built as software, RunExe can build it. Share your vision with us.</div></div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why">
+  <div class="why-grid">
+    <div class="why-l">
+      <div class="sec-eyebrow rv" style="justify-content:flex-start">Why RunExe</div>
+      <h2 class="why-title rv">We're Your <em>Tech Partner,</em><br>Not Just a Vendor</h2>
+      <p class="why-body rv">Most dev shops write code and disappear. RunExe works like an in-house engineering team — understanding your business deeply, building for the long term, and staying with you as you grow.</p>
+      <div class="why-pts">
+        <div class="wp rv"><div class="wp-ico">🎯</div><div class="wp-txt"><strong>Business-First Approach</strong><span>We understand your goals before writing a single line of code.</span></div></div>
+        <div class="wp rv"><div class="wp-ico">⚡</div><div class="wp-txt"><strong>Fast, Agile Delivery</strong><span>Weekly demos, transparent progress, no surprises at delivery.</span></div></div>
+        <div class="wp rv"><div class="wp-ico">🏗️</div><div class="wp-txt"><strong>Built to Scale</strong><span>Architecture that handles 10x your current users from day one.</span></div></div>
+        <div class="wp rv"><div class="wp-ico">🤝</div><div class="wp-txt"><strong>Long-Term Partnership</strong><span>We don't just hand over code — we stay and help you grow.</span></div></div>
+      </div>
+    </div>
+    <div class="why-r rv">
+      <div class="compare-card glass tilt-card">
+        <div class="cc-head">
+          <div class="cc-col">Dimension</div>
+          <div class="cc-col">Others</div>
+          <div class="cc-col rxe">RunExe</div>
+        </div>
+        <div class="cc-row"><div class="cc-lbl">Business Understanding</div><div class="cc-no">Write what's asked</div><div class="cc-yes">Map your domain first</div></div>
+        <div class="cc-row"><div class="cc-lbl">Communication</div><div class="cc-no">Weekly/bi-weekly</div><div class="cc-yes">Real-time updates</div></div>
+        <div class="cc-row"><div class="cc-lbl">Scalability</div><div class="cc-no">Rebuild when needed</div><div class="cc-yes">Built-in from day one</div></div>
+        <div class="cc-row"><div class="cc-lbl">After Launch</div><div class="cc-no">Project ends</div><div class="cc-yes">Ongoing partnership</div></div>
+        <div class="cc-row"><div class="cc-lbl">Cost Model</div><div class="cc-no">Hidden charges</div><div class="cc-yes">Transparent pricing</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="portfolio">
+  <div class="sec-hd rv">
+    <div class="sec-eyebrow">Our Work</div>
+    <h2 class="sec-title">Apps We've <em>Built &amp; Shipped</em></h2>
+    <p class="sec-sub">Real projects. Real results. Delivered for clients across industries.</p>
+  </div>
+  <div class="port-scroll">
+    <div class="pc glass tilt-card">
+      <div class="pc-img" style="background:linear-gradient(135deg,#A12D2F,#7a1e20)"><span class="pc-big">ERP</span></div>
+      <div class="pc-body">
+        <span class="pc-tag">Manufacturing</span>
+        <div class="pc-name">Production ERP System</div>
+        <div class="pc-desc">End-to-end ERP covering procurement, production, inventory and dispatch for a mid-size manufacturer.</div>
+        <div class="pc-stats">
+          <div><div class="pcs-v">60%</div><div class="pcs-l">Faster processing</div></div>
+          <div><div class="pcs-v">₹2Cr</div><div class="pcs-l">Annual savings</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="pc glass tilt-card">
+      <div class="pc-img" style="background:linear-gradient(135deg,#1a1a2e,#16213e)"><span class="pc-big">CRM</span></div>
+      <div class="pc-body">
+        <span class="pc-tag">Sales Platform</span>
+        <div class="pc-name">Field Sales CRM App</div>
+        <div class="pc-desc">Mobile-first CRM with geo-tracking, visit reports, order management and analytics for 500+ sales reps.</div>
+        <div class="pc-stats">
+          <div><div class="pcs-v">3×</div><div class="pcs-l">Sales velocity</div></div>
+          <div><div class="pcs-v">500+</div><div class="pcs-l">Active users</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="pc glass tilt-card">
+      <div class="pc-img" style="background:linear-gradient(135deg,#0f4c75,#1b262c)"><span class="pc-big">LMS</span></div>
+      <div class="pc-body">
+        <span class="pc-tag">EdTech</span>
+        <div class="pc-name">Online Learning Platform</div>
+        <div class="pc-desc">Full-featured LMS with live classes, recorded content, quizzes, payments and student tracking.</div>
+        <div class="pc-stats">
+          <div><div class="pcs-v">12K</div><div class="pcs-l">Students</div></div>
+          <div><div class="pcs-v">98%</div><div class="pcs-l">Uptime SLA</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="pc glass tilt-card">
+      <div class="pc-img" style="background:linear-gradient(135deg,#1b4332,#2d6a4f)"><span class="pc-big">B2B</span></div>
+      <div class="pc-body">
+        <span class="pc-tag">E-Commerce</span>
+        <div class="pc-name">B2B Distributor Portal</div>
+        <div class="pc-desc">Self-service portal for 1,200+ distributors to place orders, track shipments and manage accounts.</div>
+        <div class="pc-stats">
+          <div><div class="pcs-v">80%</div><div class="pcs-l">Support reduction</div></div>
+          <div><div class="pcs-v">1,200+</div><div class="pcs-l">Distributors</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi">
+  <div class="sec-hd rv">
+    <div class="sec-eyebrow">Testimonials</div>
+    <h2 class="sec-title">What Our <em>Clients Say</em></h2>
+  </div>
+  <div class="testi-grid">
+    <div class="tc glass tilt-card rv">
+      <div class="tc-stars">★★★★★</div>
+      <div class="tc-quote">"RunExe transformed our entire operations. They understood our factory workflow better than we did, and the ERP they built has saved us lakhs every month."</div>
+      <div class="tc-author"><div class="tc-av">RK</div><div><div class="tc-name">Rajesh Kumar</div><div class="tc-role">MD, Precision Industries</div></div></div>
+    </div>
+    <div class="tc glass tilt-card rv">
+      <div class="tc-stars">★★★★★</div>
+      <div class="tc-quote">"We had just an idea on paper. The RunExe team turned it into a fully working mobile app in 10 weeks. Professional, fast, and they kept us in the loop always."</div>
+      <div class="tc-author"><div class="tc-av">PS</div><div><div class="tc-name">Priya Sharma</div><div class="tc-role">Founder, EduReach App</div></div></div>
+    </div>
+    <div class="tc glass tilt-card rv">
+      <div class="tc-stars">★★★★★</div>
+      <div class="tc-quote">"The distributor portal they built handles 1,200+ partners daily without any issues. Our support calls dropped by 80%. Best tech investment we've made."</div>
+      <div class="tc-author"><div class="tc-av">AM</div><div><div class="tc-name">Anil Mehta</div><div class="tc-role">Director, MehCo Distributors</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" class="process">
+  <div class="sec-hd rv">
+    <div class="sec-eyebrow">Our Process</div>
+    <h2 class="sec-title">How We Deliver <em>On Time</em></h2>
+    <p class="sec-sub">A proven engineering process that ensures quality, speed, and zero surprises.</p>
+  </div>
+  <div class="proc-grid">
+    <div class="proc-item rv" data-n="1"><div class="proc-ico">🔍</div><div class="proc-title">Discovery &amp; Requirements</div><div class="proc-desc">Deep-dive into your business goals, user needs, and technical constraints to define exactly what to build.</div><div class="proc-days">Week 1–2</div></div>
+    <div class="proc-item rv" data-n="2"><div class="proc-ico">🎨</div><div class="proc-title">UI/UX Design</div><div class="proc-desc">Wireframes and high-fidelity designs that you approve before we write a single line of code.</div><div class="proc-days">Week 2–4</div></div>
+    <div class="proc-item rv" data-n="3"><div class="proc-ico">⚙️</div><div class="proc-title">Agile Development</div><div class="proc-desc">Sprint-based development with weekly demos so you see your product being built in real-time.</div><div class="proc-days">Week 4–10</div></div>
+    <div class="proc-item rv" data-n="4"><div class="proc-ico">🛡️</div><div class="proc-title">Testing &amp; QA</div><div class="proc-desc">Rigorous testing — functional, performance, security — before anything goes near production.</div><div class="proc-days">Week 9–11</div></div>
+    <div class="proc-item rv" data-n="5"><div class="proc-ico">🚀</div><div class="proc-title">Launch &amp; Deploy</div><div class="proc-desc">Production deployment on cloud with monitoring, zero-downtime rollout, and go-live support.</div><div class="proc-days">Week 12</div></div>
+    <div class="proc-item rv" data-n="6"><div class="proc-ico">📈</div><div class="proc-title">Support &amp; Scale</div><div class="proc-desc">Post-launch we handle bugs, performance improvements, new features and ongoing infrastructure.</div><div class="proc-days">Ongoing</div></div>
+  </div>
+</section>
+
+<!-- TECH -->
+<section class="tech-sec">
+  <div class="sec-hd rv">
+    <div class="sec-eyebrow">Technology</div>
+    <h2 class="sec-title">Our <em>Tech Stack</em></h2>
+    <p class="sec-sub">Battle-tested technologies chosen for performance, reliability and long-term maintainability.</p>
+  </div>
+  <div class="tech-grid">
+    <div class="tech-pill rv"><span class="tp-ico">🐘</span>PHP / Laravel</div>
+    <div class="tech-pill rv"><span class="tp-ico">☕</span>Java / Spring</div>
+    <div class="tech-pill rv"><span class="tp-ico">🎯</span>Flutter</div>
+    <div class="tech-pill rv"><span class="tp-ico">🟨</span>JavaScript</div>
+    <div class="tech-pill rv"><span class="tp-ico">⚛️</span>React / Next.js</div>
+    <div class="tech-pill rv"><span class="tp-ico">🟢</span>Node.js</div>
+    <div class="tech-pill rv"><span class="tp-ico">🐬</span>MySQL</div>
+    <div class="tech-pill rv"><span class="tp-ico">🍃</span>MongoDB</div>
+    <div class="tech-pill rv"><span class="tp-ico">🔴</span>Redis</div>
+    <div class="tech-pill rv"><span class="tp-ico">⚡</span>AWS</div>
+    <div class="tech-pill rv"><span class="tp-ico">🐳</span>Docker</div>
+    <div class="tech-pill rv"><span class="tp-ico">☸️</span>Kubernetes</div>
+    <div class="tech-pill rv"><span class="tp-ico">🔄</span>Apache Kafka</div>
+    <div class="tech-pill rv"><span class="tp-ico">🐙</span>GitHub CI/CD</div>
+    <div class="tech-pill rv"><span class="tp-ico">🔥</span>Firebase</div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="final-blob"></div>
+  <h2 class="final-title rv">Have an Idea?<br><em>Let's Build It.</em></h2>
+  <p class="final-sub rv">From concept to production-ready app — RunExe handles the engineering so you can focus on your business.</p>
+  <div class="final-btns rv">
+    <a href="#contact" class="btn-w magnetic">Start Your Project →</a>
+    <a href="#portfolio" class="btn-ow magnetic">See Our Work</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="contact-inner">
+    <div class="ci-l rv">
+      <div class="sec-eyebrow" style="justify-content:flex-start;margin-bottom:.75rem">Get In Touch</div>
+      <h2 class="contact-title">Let's Build<br>Something <em>Great</em></h2>
+      <p class="contact-body">Tell us about your project — even a rough idea is enough. We'll get back to you within 24 hours with an initial assessment and next steps.</p>
+      <div class="contact-info">
+        <div class="ci-item"><div class="ci-icon">📧</div><div class="ci-text"><div class="ci-label">Email</div><a href="mailto:info@runexe.tech">info@runexe.tech</a></div></div>
+        <div class="ci-item"><div class="ci-icon">📞</div><div class="ci-text"><div class="ci-label">Phone / WhatsApp</div><a href="tel:+919554022084">+91 9554022084</a></div></div>
+        <div class="ci-item"><div class="ci-icon">📍</div><div class="ci-text"><div class="ci-label">Address</div><address>Bhandup West, Mumbai – 400078</address></div></div>
+        <div class="ci-item"><div class="ci-icon">⏱️</div><div class="ci-text"><div class="ci-label">Response Time</div><span>Within 24 hours</span></div></div>
+      </div>
+      <div class="social-row">
+        <a href="https://instagram.com/runexe" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷 @runexe</a>
+        <a href="https://facebook.com/runexe" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+        <a href="https://linkedin.com/company/runexe" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://x.com/runexe" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="X Twitter">𝕏 runexe</a>
+      </div>
+    </div>
+    <div class="contact-form glass rv">
+      <div class="fr2">
+        <div class="fg"><label>Your Name</label><input type="text" placeholder="Full name"></div>
+        <div class="fg"><label>Company</label><input type="text" placeholder="Company name"></div>
+      </div>
+      <div class="fr2">
+        <div class="fg"><label>Email</label><input type="email" placeholder="you@company.com"></div>
+        <div class="fg"><label>Phone / WhatsApp</label><input type="tel" placeholder="+91 9554022084"></div>
+      </div>
+      <div class="fg"><label>What do you want to build?</label>
+        <select>
+          <option value="">Select project type</option>
+          <option>Mobile App (iOS / Android)</option>
+          <option>Web Application / Platform</option>
+          <option>Enterprise ERP / CRM</option>
+          <option>E-Commerce Store</option>
+          <option>Process Automation</option>
+          <option>Cloud / API Development</option>
+          <option>Something Else — I'll describe below</option>
+        </select>
+      </div>
+      <div class="fg"><label>Describe Your Idea</label><textarea placeholder="Tell us about your project, what problem it solves, who uses it, and any timeline or budget you have in mind..."></textarea></div>
+      <button class="fbtn magnetic" id="fsub" onclick="handleSubmit(this)">Send My Project Details →</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft">
+    <div class="ft-brand">
+      <div class="ft-logo-row">
+        <img src="assets/logo.png" alt="RunExe Technology" width="40" height="40" loading="lazy">
+        <span class="ft-brand-name"><span>Run</span><span class="red">Exe</span> Technology</span>
+      </div>
+      <div class="ft-brand-tag">Turning ideas into full-scale apps across every domain.</div>
+      <div class="ft-socials">
+        <a href="https://instagram.com/runexe" class="ft-soc" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷</a>
+        <a href="https://facebook.com/runexe" class="ft-soc" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+        <a href="https://linkedin.com/company/runexe" class="ft-soc" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+        <a href="https://x.com/runexe" class="ft-soc" target="_blank" rel="noopener noreferrer" aria-label="X">𝕏</a>
+      </div>
+    </div>
+    <div>
+      <div class="ft-col-t">Menu</div>
+      <ul class="ft-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="tools.html">Tools</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="ft-col-t">Services</div>
+      <ul class="ft-links">
+        <li><a href="services.html">Software Development</a></li>
+        <li><a href="services.html">UI/UX Design</a></li>
+        <li><a href="services.html">Cloud Services</a></li>
+        <li><a href="services.html">Cybersecurity</a></li>
+        <li><a href="services.html">AI &amp; ML</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="ft-col-t">Contact</div>
+      <ul class="ft-links">
+        <li><a href="mailto:info@runexe.tech">info@runexe.tech</a></li>
+        <li><a href="tel:+919554022084">+91 9554022084</a></li>
+        <li><a href="contact.html">Get in Touch</a></li>
+        <li><a href="https://linkedin.com/company/runexe" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <span>© 2026 RunExe Technology. All rights reserved.</span>
+    <span class="ft-bottom-mid">Engineering your ideas into reality.</span>
+    <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+      <span class="ti-sun" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></span>
+      <span class="ti-moon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor" stroke="none"/></svg></span>
+    </button>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script>
+(function(){
+  var finePointer=matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var isTouch=!finePointer||window.innerWidth<960;
+  var reducedMotion=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var lowEnd=navigator.hardwareConcurrency<=4||matchMedia('(max-width:960px)').matches;
+  var enableFX=finePointer&&!reducedMotion;
+  var enableThree=enableFX&&!lowEnd&&typeof THREE!=='undefined';
+
+  if(enableFX)document.body.classList.add('has-cur');
+
+  var cur=document.getElementById('cur'),curR=document.getElementById('curR'),glow=document.getElementById('mouse-glow');
+  var mx=innerWidth/2,my=innerHeight/2,rx=mx,ry=my,gx=mx,gy=my;
+  var parallaxEls=enableFX?document.querySelectorAll('.parallax-layer'):[];
+  var halfW=innerWidth/2,halfH=innerHeight/2;
+  var curOver=false;
+  var hoverTilt=null,tiltX=0,tiltY=0;
+  var hoverMag=null,magX=0,magY=0;
+
+  document.addEventListener('mousemove',function(e){
+    mx=e.clientX;my=e.clientY;
+  },{passive:true});
+
+  if(enableFX){
+    document.addEventListener('mouseover',function(e){
+      var t=e.target;
+      var over=t.closest&&t.closest('a,button,input,select,textarea,[role="button"]');
+      if(over!==curOver){
+        curOver=over;
+        document.body.classList.toggle('cur-over-link',!!over);
+      }
+    },{passive:true});
+
+    document.querySelectorAll('.tilt-card').forEach(function(card){
+      card.addEventListener('mouseenter',function(){hoverTilt=card;},{passive:true});
+      card.addEventListener('mousemove',function(e){
+        if(hoverTilt!==card)return;
+        var r=card.getBoundingClientRect();
+        tiltX=(e.clientX-r.left)/r.width-.5;
+        tiltY=(e.clientY-r.top)/r.height-.5;
+      },{passive:true});
+      card.addEventListener('mouseleave',function(){
+        if(hoverTilt===card){hoverTilt=null;card.style.transform='';}
+      },{passive:true});
+    });
+
+    document.querySelectorAll('.magnetic').forEach(function(b){
+      b.addEventListener('mouseenter',function(){hoverMag=b;},{passive:true});
+      b.addEventListener('mousemove',function(e){
+        if(hoverMag!==b)return;
+        var r=b.getBoundingClientRect();
+        magX=(e.clientX-r.left-r.width/2)*.22;
+        magY=(e.clientY-r.top-r.height/2)*.28;
+      },{passive:true});
+      b.addEventListener('mouseleave',function(){
+        if(hoverMag===b){hoverMag=null;b.style.transform='';}
+      },{passive:true});
+    });
+  }
+
+  function pointerLoop(){
+    if(cur)cur.style.transform='translate3d('+mx+'px,'+my+'px,0) translate(-50%,-50%)';
+    rx+=(mx-rx)*.42;ry+=(my-ry)*.42;
+    if(curR)curR.style.transform='translate3d('+rx+'px,'+ry+'px,0) translate(-50%,-50%)';
+    gx+=(mx-gx)*.28;gy+=(my-gy)*.28;
+    if(glow)glow.style.transform='translate3d('+gx+'px,'+gy+'px,0) translate(-50%,-50%)';
+    if(parallaxEls.length){
+      var px=(mx-halfW),py=(my-halfH);
+      for(var i=0;i<parallaxEls.length;i++){
+        var el=parallaxEls[i],d=parseFloat(el.dataset.depth||0.03);
+        el.style.transform='translate3d('+(px*d)+'px,'+(py*d)+'px,0)';
+      }
+    }
+    if(hoverTilt){
+      hoverTilt.style.transform='perspective(800px) rotateY('+(tiltX*12)+'deg) rotateX('+(-tiltY*12)+'deg) translate3d(0,-5px,0) scale(1.02)';
+    }
+    if(hoverMag){
+      hoverMag.style.transform='translate3d('+magX+'px,'+magY+'px,0)';
+    }
+    requestAnimationFrame(pointerLoop);
+  }
+  if(enableFX)requestAnimationFrame(pointerLoop);
+
+  addEventListener('resize',function(){
+    halfW=innerWidth/2;halfH=innerHeight/2;
+  },{passive:true});
+
+  var threeMeshes=[];
+  function updateThreeTheme(theme){
+    var canvas=document.getElementById('three-canvas');
+    if(canvas)canvas.style.opacity=getComputedStyle(document.documentElement).getPropertyValue('--three-opacity').trim()||'0.3';
+    threeMeshes.forEach(function(m,i){
+      m.material.color.setHex(i%2?0xA12D2F:(theme==='dark'?0x333333:0xb8b8c0));
+      m.material.opacity=theme==='dark'?0.35:0.22;
+    });
+  }
+  function initTheme(){
+    var html=document.documentElement;
+    var btn=document.getElementById('themeToggle');
+    if(!btn)return;
+    function setTheme(theme){
+      html.setAttribute('data-theme',theme);
+      localStorage.setItem('runexe-theme',theme);
+      btn.setAttribute('aria-label',theme==='dark'?'Switch to light mode':'Switch to dark mode');
+      updateThreeTheme(theme);
+    }
+    btn.addEventListener('click',function(){
+      setTheme(html.getAttribute('data-theme')==='dark'?'light':'dark');
+    });
+    updateThreeTheme(html.getAttribute('data-theme')||'light');
+  }
+  initTheme();
+
+  function initThree(){
+    if(!enableThree)return;
+    var canvas=document.getElementById('three-canvas');
+    var renderer=new THREE.WebGLRenderer({canvas:canvas,alpha:true,antialias:false,powerPreference:'high-performance'});
+    renderer.setPixelRatio(Math.min(devicePixelRatio,lowEnd?1:1.5));
+    var scene=new THREE.Scene();
+    var camera=new THREE.PerspectiveCamera(60,innerWidth/innerHeight,.1,100);
+    camera.position.z=8;
+    var meshes=[];
+    var geoms=[
+      new THREE.IcosahedronGeometry(.55,0),
+      new THREE.OctahedronGeometry(.45,0),
+      new THREE.TorusGeometry(.35,.08,6,16),
+      new THREE.BoxGeometry(.5,.5,.5)
+    ];
+    geoms.forEach(function(g,i){
+      var mat=new THREE.MeshBasicMaterial({color:i%2?0xA12D2F:0x333333,wireframe:true,transparent:true,opacity:.35});
+      var m=new THREE.Mesh(g,mat);
+      m.position.set((Math.random()-.5)*12,(Math.random()-.5)*8,(Math.random()-.5)*6-2);
+      m.userData={rx:Math.random()*.003+.001,ry:Math.random()*.004+.001,sy:Math.random()*.0005+.0002};
+      scene.add(m);meshes.push(m);threeMeshes.push(m);
+    });
+    function resize(){
+      renderer.setSize(innerWidth,innerHeight,false);
+      camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();
+    }
+    resize();addEventListener('resize',resize,{passive:true});
+    var t=0,visible=true,lastThree=0;
+    document.addEventListener('visibilitychange',function(){visible=!document.hidden;},{passive:true});
+    function animate(now){
+      requestAnimationFrame(animate);
+      if(!visible||(now-lastThree)<32)return;
+      lastThree=now;
+      t+=.003;
+      for(var i=0;i<meshes.length;i++){
+        var m=meshes[i];
+        m.rotation.x+=m.userData.rx;m.rotation.y+=m.userData.ry;
+        m.position.y+=Math.sin(t+i)*m.userData.sy;
+      }
+      camera.position.x+=(mx/innerWidth-.5)*.25;
+      camera.position.y+=(-my/innerHeight+.5)*.18;
+      camera.lookAt(0,0,0);
+      renderer.render(scene,camera);
+    }
+    requestAnimationFrame(animate);
+    updateThreeTheme(document.documentElement.getAttribute('data-theme')||'light');
+  }
+
+  function initHeroMotion(){
+    if(reducedMotion||typeof gsap==='undefined')return;
+    gsap.utils.toArray('.hv-float').forEach(function(el,i){
+      gsap.set(el,{force3D:true});
+      gsap.timeline({repeat:-1,delay:i*.3})
+        .to(el,{x:5,y:-7,rotation:.9,duration:.09,ease:'power3.out'})
+        .to(el,{x:-4,y:5,rotation:-.7,duration:.07,ease:'power2.inOut'})
+        .to(el,{x:4,y:-6,rotation:.6,duration:.08,ease:'power2.inOut'})
+        .to(el,{x:-3,y:4,rotation:-.5,duration:.06,ease:'power2.inOut'})
+        .to(el,{x:2,y:-3,rotation:.3,duration:.05,ease:'power2.out'})
+        .to(el,{x:0,y:0,rotation:0,duration:.1,ease:'power2.inOut'})
+        .to({}, {duration:.45+i*.12});
+    });
+    var phone=document.querySelector('.hv-phone');
+    if(phone){
+      gsap.to(phone,{y:-5,duration:.9,repeat:-1,yoyo:true,ease:'sine.inOut'});
+    }
+  }
+
+  // Loader
+  window.addEventListener('load',function(){
+    setTimeout(function(){document.getElementById('ldrLogo').classList.add('show');},80);
+    setTimeout(function(){document.getElementById('ldrSub').classList.add('show');},200);
+    setTimeout(function(){document.getElementById('ldrBar').classList.add('show');},280);
+    setTimeout(function(){document.getElementById('ldrFill').style.width='100%';},320);
+    setTimeout(function(){
+      var l=document.getElementById('loader');
+      l.style.transition='opacity .5s';l.style.opacity='0';
+      document.body.classList.add('loaded');
+      setTimeout(function(){l.style.display='none';boot();initThree();},520);
+    },2200);
+  });
+
+  // Marquee — slow JS scroll (~12px/s) so text stays readable
+  var mqItems=['⚡ Mobile Apps','🖥️ Web Platforms','🤖 Automation','☁️ Cloud Solutions','🛒 E-Commerce','🏥 Healthcare','🏭 Manufacturing','📚 EdTech','💰 FinTech','🚚 Logistics','🏠 Real Estate','🍽️ Food Tech','🔗 API Integration','📊 Analytics Dashboards','🔒 Secure Systems'];
+  var mqTrack=document.getElementById('mq');
+  var mqHtml=mqItems.map(function(t){return '<div class="mq-item">'+t+'</div>';}).join('');
+  mqTrack.innerHTML=mqHtml+mqHtml;
+  function initMarquee(){
+    var half=mqTrack.scrollWidth/2;
+    var speed=8;
+    var x=0,paused=false,last=performance.now();
+    var sec=mqTrack.parentElement;
+    sec.addEventListener('mouseenter',function(){paused=true;});
+    sec.addEventListener('mouseleave',function(){paused=false;last=performance.now();});
+    function step(now){
+      if(!paused){
+        var dt=(now-last)/1000;
+        if(dt>0.05)dt=0.05;
+        x-=speed*dt;
+        if(x<=-half)x+=half;
+        mqTrack.style.transform='translate3d('+x+'px,0,0)';
+      }
+      last=now;
+      requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if(document.fonts&&document.fonts.ready){document.fonts.ready.then(initMarquee);}else{setTimeout(initMarquee,100);}
+
+  function boot(){
+    gsap.registerPlugin(ScrollTrigger);
+
+    if(typeof Lenis!=='undefined'){
+      var lenis=new Lenis({duration:1.2,easing:function(t){return Math.min(1,1.001-Math.pow(2,-10*t));},smoothWheel:true});
+      lenis.on('scroll',ScrollTrigger.update);
+      gsap.ticker.add(function(time){lenis.raf(time*1000);});
+      gsap.ticker.lagSmoothing(0);
+    }
+
+    gsap.to('.hero-badge',{opacity:1,y:0,duration:.5,delay:.1});
+    gsap.to('h1 .wd',{y:0,opacity:1,duration:.7,ease:'power3.out',stagger:.08,delay:.2});
+    gsap.to('.hero-sub',{opacity:1,y:0,duration:.6,delay:.55,ease:'power2.out'});
+    gsap.to('.hero-btns',{opacity:1,y:0,duration:.6,delay:.75,ease:'power2.out'});
+    gsap.to('.hero-trust',{opacity:1,duration:.5,delay:1});
+
+    initHeroMotion();
+
+    ScrollTrigger.create({start:'top -60',onUpdate:function(s){
+      document.getElementById('nb').classList.toggle('sc',s.scroll()>60);
+    }});
+
+    gsap.utils.toArray('.rv').forEach(function(el){
+      gsap.fromTo(el,{opacity:0,y:40},{opacity:1,y:0,duration:.8,ease:'power3.out',
+        scrollTrigger:{trigger:el,start:'top 88%',toggleActions:'play none none none'}
+      });
+    });
+
+    [{id:'s1',v:120},{id:'s2',v:65},{id:'s3',v:98},{id:'s4',v:35}].forEach(function(s){
+      ScrollTrigger.create({trigger:'#'+s.id,start:'top 85%',once:true,onEnter:function(){
+        var o={v:0};
+        gsap.to(o,{v:s.v,duration:1.6,ease:'power2.out',onUpdate:function(){
+          document.getElementById(s.id).textContent=Math.round(o.v);
+        }});
+      }});
+    });
+
+    document.querySelectorAll('.cc-row').forEach(function(r,i){
+      ScrollTrigger.create({trigger:r,start:'top 88%',onEnter:function(){
+        setTimeout(function(){r.classList.add('vi');},i*80);
+      }});
+    });
+  }
+
+  window.toggleMob=function(){
+    var m=document.getElementById('mobMenu');
+    m.style.display=m.style.display==='flex'?'none':'flex';
+  };
+
+  window.handleSubmit=function(btn){
+    btn.textContent='Sending…';
+    setTimeout(function(){
+      btn.textContent='✓ Sent! We\'ll reply within 24 hours';
+      btn.style.background='linear-gradient(135deg,#22c55e,#16a34a)';
+      setTimeout(function(){
+        btn.textContent='Send My Project Details →';
+        btn.style.background='';
+      },4000);
+    },1500);
+  };
+})();
+</script>
+</body>
+</html>

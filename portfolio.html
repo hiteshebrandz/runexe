@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Work — RunExe Technology</title>
+<meta name="description" content="Explore RunExe Technology portfolio — web apps, mobile apps, cloud migrations, and UI/UX projects delivered for clients across industries.">
+<link rel="canonical" href="https://runexe.tech/portfolio.html">
+<meta name="theme-color" content="#A12D2F">
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>(function(){var t=localStorage.getItem('runexe-theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');})();</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<nav id="nb">
+  <a href="index.html" class="nl"><img class="nl-ico" src="assets/logo.png" alt="RunExe" width="42" height="42"><span class="nl-txt"><span>Run</span><span class="red">Exe</span></span></a>
+  <div class="nav-end">
+    <ul class="nm">
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="tools.html">Tools</a></li><li><a href="blog.html">Blog</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html" class="ncta">Contact Us</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMob()" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mob-menu" id="mobMenu">
+  <a href="index.html" onclick="toggleMob()">Home</a><a href="about.html" onclick="toggleMob()">About</a><a href="services.html" onclick="toggleMob()">Services</a><a href="portfolio.html" onclick="toggleMob()">Portfolio</a><a href="tools.html" onclick="toggleMob()">Tools</a><a href="blog.html" onclick="toggleMob()">Blog</a><a href="careers.html" onclick="toggleMob()">Careers</a><a href="contact.html" class="mcta" onclick="toggleMob()">Contact Us</a>
+</div>
+
+<header class="page-hero">
+  <div class="page-hero-inner">
+    <div class="sec-eyebrow">Case Studies</div>
+    <h1>Our <em>Work</em></h1>
+    <p class="page-hero-sub">A selection of projects that showcase our expertise across industries.</p>
+  </div>
+</header>
+
+<main>
+  <div class="page-content">
+    <div class="filter-tabs">
+      <button class="filter-tab active" data-filter="all">All</button>
+      <button class="filter-tab" data-filter="web">Web Apps</button>
+      <button class="filter-tab" data-filter="mobile">Mobile</button>
+      <button class="filter-tab" data-filter="cloud">Cloud</button>
+      <button class="filter-tab" data-filter="design">Design</button>
+    </div>
+    <div class="portfolio-grid">
+      <div class="glass pc-card" data-cat="web">
+        <div class="pc-body">
+          <span class="pc-cat">Web Apps &middot; FinEdge Solutions</span>
+          <h3>FinEdge Dashboard</h3>
+          <p>A real-time financial analytics dashboard built with React and Laravel, serving 10,000+ daily active users.</p>
+          <div class="pc-tags"><span class="pc-tag">React</span><span class="pc-tag">Laravel</span><span class="pc-tag">PostgreSQL</span><span class="pc-tag">AWS</span></div>
+        </div>
+      </div>
+      <div class="glass pc-card" data-cat="mobile">
+        <div class="pc-body">
+          <span class="pc-cat">Mobile &middot; RetailSync</span>
+          <h3>RetailSync Mobile App</h3>
+          <p>A cross-platform inventory management app built with Flutter, syncing in real-time across 50+ store locations.</p>
+          <div class="pc-tags"><span class="pc-tag">Flutter</span><span class="pc-tag">Firebase</span><span class="pc-tag">REST API</span></div>
+        </div>
+      </div>
+      <div class="glass pc-card" data-cat="cloud">
+        <div class="pc-body">
+          <span class="pc-cat">Cybersecurity &middot; SecureBase</span>
+          <h3>SecureBase Security Audit</h3>
+          <p>Comprehensive penetration testing and security hardening for a fintech platform handling sensitive user data.</p>
+          <div class="pc-tags"><span class="pc-tag">Security Audit</span><span class="pc-tag">OWASP</span><span class="pc-tag">Pen Testing</span></div>
+        </div>
+      </div>
+      <div class="glass pc-card" data-cat="cloud">
+        <div class="pc-body">
+          <span class="pc-cat">Cloud &middot; MedStore India</span>
+          <h3>CloudMigrate Pro</h3>
+          <p>End-to-end migration of a legacy on-premise system to AWS, cutting infrastructure costs by 40%.</p>
+          <div class="pc-tags"><span class="pc-tag">AWS</span><span class="pc-tag">Docker</span><span class="pc-tag">Terraform</span><span class="pc-tag">CI/CD</span></div>
+        </div>
+      </div>
+      <div class="glass pc-card" data-cat="web">
+        <div class="pc-body">
+          <span class="pc-cat">Web Apps &middot; EduPath</span>
+          <h3>EduPath Learning Platform</h3>
+          <p>A full-featured LMS with video streaming, quizzes, and progress tracking for 5,000+ students.</p>
+          <div class="pc-tags"><span class="pc-tag">Vue.js</span><span class="pc-tag">Node.js</span><span class="pc-tag">MongoDB</span><span class="pc-tag">Stripe</span></div>
+        </div>
+      </div>
+      <div class="glass pc-card" data-cat="design">
+        <div class="pc-body">
+          <span class="pc-cat">Design &middot; HealthTrack</span>
+          <h3>HealthTrack UI Redesign</h3>
+          <p>Complete UI/UX overhaul of a healthcare app, improving user retention by 35% post-launch.</p>
+          <div class="pc-tags"><span class="pc-tag">Figma</span><span class="pc-tag">UI/UX</span><span class="pc-tag">User Research</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<section class="cta-block">
+  <h2>Want to See More or Discuss Your Project?</h2>
+  <p>We'd love to hear about your idea and show you what's possible.</p>
+  <a href="contact.html" class="btn-w">Start a Conversation</a>
+</section>
+
+<footer>
+  <div class="ft">
+    <div class="ft-brand">
+      <div class="ft-logo-row"><img src="assets/logo.png" alt="RunExe Technology" width="40" height="40"><span class="ft-brand-name"><span>Run</span><span class="red">Exe</span> Technology</span></div>
+      <div class="ft-brand-tag">Turning ideas into full-scale apps across every domain.</div>
+      <div class="ft-socials">
+        <a href="https://instagram.com/runexe" class="ft-soc" target="_blank" rel="noopener">IG</a>
+        <a href="https://facebook.com/runexe" class="ft-soc" target="_blank" rel="noopener">f</a>
+        <a href="https://linkedin.com/company/runexe" class="ft-soc" target="_blank" rel="noopener">in</a>
+        <a href="https://x.com/runexe" class="ft-soc" target="_blank" rel="noopener">X</a>
+      </div>
+    </div>
+    <div><div class="ft-col-t">Menu</div><ul class="ft-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="tools.html">Tools</a></li><li><a href="blog.html">Blog</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+    <div><div class="ft-col-t">Services</div><ul class="ft-links"><li><a href="services.html">Software Development</a></li><li><a href="services.html">UI/UX Design</a></li><li><a href="services.html">Cloud Services</a></li><li><a href="services.html">Cybersecurity</a></li><li><a href="services.html">AI &amp; ML</a></li></ul></div>
+    <div><div class="ft-col-t">Contact</div><ul class="ft-links"><li><a href="mailto:info@runexe.tech">info@runexe.tech</a></li><li><a href="tel:+919554022084">+91 9554022084</a></li><li><a href="contact.html">Get in Touch</a></li><li><a href="https://linkedin.com/company/runexe" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+  </div>
+  <div class="ft-bottom">
+    <span>&copy; 2026 RunExe Technology. All rights reserved.</span>
+    <span class="ft-bottom-mid">Engineering your ideas into reality.</span>
+    <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode"><span class="ti-sun" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></span><span class="ti-moon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor" stroke="none"/></svg></span></button>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
